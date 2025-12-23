@@ -11,9 +11,9 @@ const app = express();
 app.use(express.json());
 
 
-app.use("/login", authRoutes);
-app.use("/products", productRoutes);
-app.use("/orders", orderRoutes);
+app.use("/login1", authRoutes);
+app.use("/products1", productRoutes);
+app.use("/orders1", orderRoutes);
 
 
 app.listen(process.env.PORT, () => {
